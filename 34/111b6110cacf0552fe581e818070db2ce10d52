@@ -1,0 +1,14 @@
+forge/index.html
+  h_cecef54f48fd51 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34111b6110cacf0552fe581e818070db2ce10d52",
+  "prompts": {},
+  "humans": {
+    "h_cecef54f48fd51": {
+      "author": "昀廷 <xingliangjun.xlj@antgroup.com>"
+    }
+  }
+}
