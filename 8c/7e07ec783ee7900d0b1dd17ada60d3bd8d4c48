@@ -1,0 +1,19 @@
+index.html
+  s_05c0f75f848aff::t_54be3d4b19fe04 123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8c7e07ec783ee7900d0b1dd17ada60d3bd8d4c48",
+  "prompts": {},
+  "sessions": {
+    "s_05c0f75f848aff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2751e-a1fd-7473-980f-0fe32520ea26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昀廷 <xingliangjun.xlj@antgroup.com>"
+    }
+  }
+}
