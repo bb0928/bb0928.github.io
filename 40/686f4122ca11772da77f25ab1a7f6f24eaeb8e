@@ -1,0 +1,23 @@
+index.html
+  s_0c3a2dde12bda3::t_db100bee275a3b 113,128-144
+  s_0c3a2dde12bda3::t_fea9ad09fe42da 145-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "40686f4122ca11772da77f25ab1a7f6f24eaeb8e",
+  "prompts": {},
+  "sessions": {
+    "s_0c3a2dde12bda3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13fa0-699b-7ec1-a8b8-7019576f7ede",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昀廷 <xingliangjun.xlj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_db100bee275a3b": 6
+  }
+}
